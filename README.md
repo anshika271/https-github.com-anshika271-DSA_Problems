@@ -293,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0507-perfect-number](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/0628-maximum-product-of-three-numbers) |
+| [1025-divisor-game](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/1025-divisor-game) |
 | [1137-n-th-tribonacci-number](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/1137-n-th-tribonacci-number) |
 | [1922-count-good-numbers](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/1922-count-good-numbers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -340,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/0678-valid-parenthesis-string) |
 | [0746-min-cost-climbing-stairs](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/0746-min-cost-climbing-stairs) |
 | [0907-sum-of-subarray-minimums](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/0907-sum-of-subarray-minimums) |
+| [1025-divisor-game](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/1025-divisor-game) |
 | [1137-n-th-tribonacci-number](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/1137-n-th-tribonacci-number) |
 | [3693-climbing-stairs-ii](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/3693-climbing-stairs-ii) |
 ## Recursion
@@ -733,4 +735,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0175-combine-two-tables](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/0175-combine-two-tables) |
 | [0176-second-highest-salary](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/0176-second-highest-salary) |
 | [0182-duplicate-emails](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/0182-duplicate-emails) |
+## Brainteaser
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/1025-divisor-game) |
+## Game Theory
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/1025-divisor-game) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
