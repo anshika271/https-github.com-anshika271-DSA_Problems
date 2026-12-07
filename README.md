@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/0005-longest-palindromic-substring) |
 | [0013-roman-to-integer](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/0022-generate-parentheses) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
@@ -564,6 +566,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Trie
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/0014-longest-common-prefix) |
 | [0692-top-k-frequent-words](https://github.com/anshika271/https-github.com-anshika271-DSA_Problems/tree/master/0692-top-k-frequent-words) |
 ## Queue
 |  |
